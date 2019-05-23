@@ -18,9 +18,11 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `content`         | string    | not null                  |
+| `title`           | string    |                           |
+| `description`     | text      |                           |
 | `type`            | string    | not null                  |         
 | `author_id`       | integer   | not null, indexed, foreign key  |
+| `reblog_id`       | integer   |                           |     # bonus feature
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
