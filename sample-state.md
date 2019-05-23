@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     users: {
@@ -32,7 +33,7 @@
         likes_Ids: [3],
         authorId: 2 
       }
-    }
+    },
   },
   ui: {
     loading: true/false
@@ -43,3 +44,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
