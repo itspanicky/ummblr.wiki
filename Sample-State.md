@@ -5,18 +5,24 @@
       1: {
         id: 1,
         username: "itspanicky",
+        followers: [2,3],
+        followings: [2],
         postIds: [1],
         likes: []
       },
       2: {
         id: 2,
         username: "trufish",
+        followers: [1],
+        followings: [],
         postIds: [2],
         likes: [1]
       },
       3: {
         id: 3,
         username: "spamicky",
+        followers: [],
+        followings: [1],
         postIds: [],
         likes: [1, 2]
       }
