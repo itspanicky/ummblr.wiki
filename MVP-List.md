@@ -23,5 +23,8 @@ ummblr, a Tumblr clone, is a social media application that allows users to post 
 + Logged in users can like a post
 + Like counts are displayed for each post
 
-### 7. User's show page (blog) (06/12/2018, 2 day)
+### 7. Reblogs (06/12/2018, 1 day)
++ Logged in users can reblog a post
+
+### 8. User's show page (blog) (06/13/2018, 1 day)
 + Each user will have their own blog page listing all of their posts
