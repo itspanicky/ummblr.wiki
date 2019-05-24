@@ -21,5 +21,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
       + `PostIndexItem`
 + `/posts/:post:Id`
   + `PostShow`
-+ `/posts/:postId/edit
++ `/posts/:postId/edit`
   + `PostForm`
