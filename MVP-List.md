@@ -3,9 +3,9 @@ ummblr, a Tumblr clone, is a social media application that allows users to post 
 ### 1. Hosting on Heroku (06/04/2018)
 
 ### 2. New account creation, login, and guest/demo login (06/04/2018, 2 days)
-+ Users can sign up, sign in, log out
++ Users can sign up, log in, log out
 + Users can use a demo login to try the site
-+ Users can't use certain features without logging in
++ Users can't use certain features without logging in (creating posts, following users, liking posts, reblogging posts)
 
 ### 3. Posts (06/06/2018, 2 day)
 + Logged in users can create, edit, and delete their own posts
@@ -21,7 +21,6 @@ ummblr, a Tumblr clone, is a social media application that allows users to post 
 
 ### 6. Likes (06/11/2018, 1 day)
 + Logged in users can like a post
-+ Like counts are displayed for each post
 
 ### 7. Reblogs (06/12/2018, 1 day)
 + Logged in users can reblog a post
