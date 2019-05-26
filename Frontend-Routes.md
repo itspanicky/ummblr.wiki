@@ -3,23 +3,30 @@ Our components are organized as follows:
 + `Root`
   + `App`
     + `NavBar`
-    + (main component goes here)
+    + `App`
     + `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
++ `/`
+  + `Homepage`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
 + `/dashboard`
-  + `PostIndex`
-    + `PostIndexItem`
-+ `/users/:userId`
-  + `Profile`
+  + `PostIndexContainer`
     + `PostIndex`
       + `PostIndexItem`
 + `/posts/:post:Id`
   + `PostShow`
 + `/posts/:postId/edit`
-  + `PostForm`
+  + `EditPostFormContainer`
+    + `PostForm`
++ `/reblog/:postId`
+  + `ReblogPostFormContainer`
+    + `PostForm`
++ `/users/:userId`
+  + `Profile`
+    + `PostIndex`
+      + `PostIndexItem`
