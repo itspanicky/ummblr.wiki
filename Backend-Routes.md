@@ -7,7 +7,8 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of User Search feature
++ `GET /api/users` - returns all users information from User search feature # maybe I won't need this
++ `GET /api/users/:userId` - returns a user's show page
 + `POST /api/users` - sign up
 
 ### `session`
