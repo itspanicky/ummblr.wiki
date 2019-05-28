@@ -47,14 +47,26 @@
         authorId: 2 
       },
       3: {
-        id: 2,
+        id: 3,
         type: "gif",
         title: "Umm..."
-        description: "Ha!",
+        description: "umm!",
         attachments: [],
         likesIds: [3],
         authorId: 2 
       }
+    },
+    likes: {
+      1: {
+        id: 1,
+        postId: 1,
+        userId: 2
+      },
+      2: {
+        id: 2,
+        postId: 2,
+        userId: [1,3]
+      },
     },
   },
   ui: {
