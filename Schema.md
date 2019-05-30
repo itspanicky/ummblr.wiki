@@ -19,7 +19,7 @@
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
 | `title`           | string    | not null                        |
-| `description`     | text      |                                 |
+| `content`         | text      |                                 |
 | `type`            | string    | not null                        |         
 | `author_id`       | integer   | not null, indexed, foreign key  |
 | `created_at`      | datetime  | not null                        |
