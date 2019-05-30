@@ -18,7 +18,7 @@
 | column name       | data type | details                         |
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
-| `title`           | string    |                                 |
+| `title`           | string    | not null                        |
 | `description`     | text      |                                 |
 | `type`            | string    | not null                        |         
 | `author_id`       | integer   | not null, indexed, foreign key  |
@@ -27,6 +27,7 @@
 
 + `author_id` references `users`
 + index on [:id, :author_id]`
++ index on `title` # possibly to allow searching later on
 
 ## `follows`
 | column name       | data type | details                        |
